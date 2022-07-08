@@ -59,6 +59,7 @@ Here are some ideas to get you started:
 ![Yarn](https://img.shields.io/badge/-Yarn-333333?style=flat&logo=yarn)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-333333?style=flat&logo=TypeScript)
 ![ECMAScript6](https://img.shields.io/badge/-ECMAScript6-333333?style=flat&logo=ECMAScript6)
+![PNpm](https://img.shields.io/badge/-ECMAScript6-333333?style=flat&logo=ECMAScript6)
 - 2020⚡️ &#160; ![C++](https://img.shields.io/badge/-C++-333333?style=flat&logo=C%2b%2b)
 ![CMake](https://img.shields.io/badge/-CMake-333333?style=flat&logo=CMake)
 ![Upx](https://img.shields.io/badge/-Upx-333333?style=flat&logo=upx)
